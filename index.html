@@ -1,0 +1,559 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Navneet Kumar Yadav — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Mono:wght@400;500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">NKY<span>.</span></div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#dsa">DSA</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="#" class="nav-cta">Resume ↓</a>
+  <div class="nav-toggle" onclick="document.querySelector('.nav-links').style.display='flex'" aria-label="Toggle menu">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-grid"></div>
+  <div class="hero-glow"></div>
+  <div class="hero-glow2"></div>
+  <div class="hero-content">
+    <div class="hero-eyebrow">Available for Internships &amp; Collaborations</div>
+    <div class="hero-name">
+      <div class="first">Navneet Kumar</div>
+      <div class="last">Yadav</div>
+    </div>
+    <p class="hero-sub">Electrical Engineering Student @ NIT Silchar</p>
+    <div class="hero-tagline">
+      Full-Stack Developer <span>/</span> DSA Enthusiast <span>/</span> Machine Learning Learner
+    </div>
+    <div class="hero-actions">
+      <a href="#" class="btn-primary">⬇ Download Resume</a>
+      <a href="#contact" class="btn-ghost">Get in Touch →</a>
+    </div>
+    <div class="hero-socials">
+      <a href="https://github.com/" target="_blank" class="social-btn">⌥ GitHub</a>
+      <a href="https://linkedin.com/" target="_blank" class="social-btn">in LinkedIn</a>
+      <a href="mailto:navneet@example.com" class="social-btn">@ Email</a>
+    </div>
+    <div class="hero-stat-row">
+      <div class="hero-stat"><div class="num">400<span>+</span></div><div class="lbl">LeetCode Solved</div></div>
+      <div class="hero-stat"><div class="num">5<span>+</span></div><div class="lbl">Projects Built</div></div>
+      <div class="hero-stat"><div class="num">2<span>nd</span></div><div class="lbl">Year @ NIT Silchar</div></div>
+      <div class="hero-stat"><div class="num">3<span>+</span></div><div class="lbl">Hackathons</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-text">
+        <div class="section-label">About Me</div>
+        <h2 class="section-title">Passionate about building &amp; problem‑solving</h2>
+        <div class="divider"></div>
+        <p>I am a <strong>second-year Electrical Engineering student at NIT Silchar</strong> with a passion for software development, problem-solving, and scalable systems.</p>
+        <p>I enjoy building <strong>full-stack applications</strong>, solving <strong>DSA problems</strong>, and exploring <strong>machine learning</strong>. My engineering background gives me a unique perspective on how systems work at a deeper level.</p>
+        <p>When I'm not coding, I'm exploring new tech, contributing to open source, or helping fellow students with competitive programming.</p>
+        <div class="about-highlight">
+          <span class="highlight-pill">🎓 NIT Silchar</span>
+          <span class="highlight-pill">⚡ Electrical Engg.</span>
+          <span class="highlight-pill">📍 India</span>
+          <span class="highlight-pill">🚀 Open to Internships</span>
+        </div>
+      </div>
+      <div class="about-card-col">
+        <div class="info-card">
+          <div class="ic-label">Institution</div>
+          <div class="ic-val">National Institute of Technology, Silchar</div>
+          <div class="ic-sub">B.Tech — Electrical Engineering</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-label">Currently Building</div>
+          <div class="ic-val">AIVA — AI Voice Assistant</div>
+          <div class="ic-sub">Full-stack AI application with voice interface</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-label">Interests</div>
+          <div class="ic-val">DSA · Full-Stack Dev · Machine Learning</div>
+          <div class="ic-sub">Systems Design · Competitive Programming</div>
+        </div>
+        <div class="info-card">
+          <div class="ic-label">Goal</div>
+          <div class="ic-val">Software Engineering Internship 2025</div>
+          <div class="ic-sub">Open to SDE, ML, and Full-Stack roles</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="container">
+    <div class="section-label">Tech Stack</div>
+    <h2 class="section-title">Skills &amp; Technologies</h2>
+    <div class="divider"></div>
+    <div class="skills-categories">
+      <div class="skill-group">
+        <div class="sg-header">
+          <div class="sg-icon purple">{ }</div>
+          <span class="sg-title">Languages</span>
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip">C++</span>
+          <span class="skill-chip">Python</span>
+          <span class="skill-chip">JavaScript</span>
+          <span class="skill-chip">SQL</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="sg-header">
+          <div class="sg-icon teal">⚙</div>
+          <span class="sg-title">Web Development</span>
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip">React</span>
+          <span class="skill-chip">Node.js</span>
+          <span class="skill-chip">Express.js</span>
+          <span class="skill-chip">MongoDB</span>
+          <span class="skill-chip">HTML/CSS</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="sg-header">
+          <div class="sg-icon amber">◈</div>
+          <span class="sg-title">Tools</span>
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip">Git &amp; GitHub</span>
+          <span class="skill-chip">Docker</span>
+          <span class="skill-chip">Linux</span>
+          <span class="skill-chip">Postman</span>
+        </div>
+      </div>
+      <div class="skill-group">
+        <div class="sg-header">
+          <div class="sg-icon pink">◬</div>
+          <span class="sg-title">Machine Learning</span>
+        </div>
+        <div class="skill-chips">
+          <span class="skill-chip">NumPy</span>
+          <span class="skill-chip">Pandas</span>
+          <span class="skill-chip">Scikit-learn</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <div class="container">
+    <div class="section-label">Featured Work</div>
+    <h2 class="section-title">Projects ⭐</h2>
+    <div class="divider"></div>
+    <div class="projects-grid">
+
+      <!-- AIVA - Featured -->
+      <div class="project-card featured">
+        <div class="project-visual">
+          <div class="project-visual-bg"><div class="pv-pattern"></div></div>
+          <div class="pv-icon">AIVA</div>
+          <span class="pv-badge">🔴 LIVE</span>
+        </div>
+        <div class="project-body">
+          <div class="project-name">AIVA — AI Voice Assistant</div>
+          <p class="project-desc">An intelligent voice assistant built with a full-stack architecture. AIVA leverages natural language processing to respond to user queries, execute tasks, and deliver a seamless voice-first experience. Currently in active development as the flagship project.</p>
+          <div class="project-stack">
+            <span class="stack-tag">React</span>
+            <span class="stack-tag">Node.js</span>
+            <span class="stack-tag">Express.js</span>
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">NLP</span>
+            <span class="stack-tag">MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link primary">Live Demo ↗</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- E-commerce Backend -->
+      <div class="project-card">
+        <div class="project-visual">
+          <div class="project-visual-bg"><div class="pv-pattern"></div></div>
+          <div class="pv-icon">API</div>
+          <span class="pv-badge">Backend</span>
+        </div>
+        <div class="project-body">
+          <div class="project-name">E-commerce Backend API</div>
+          <p class="project-desc">A RESTful backend API for an e-commerce platform with authentication, product management, order processing, and payment integration. Built for scalability.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Node.js</span>
+            <span class="stack-tag">Express.js</span>
+            <span class="stack-tag">MongoDB</span>
+            <span class="stack-tag">JWT</span>
+            <span class="stack-tag">REST</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link primary">Live Demo ↗</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- DSA Tracker -->
+      <div class="project-card">
+        <div class="project-visual">
+          <div class="project-visual-bg"><div class="pv-pattern"></div></div>
+          <div class="pv-icon">CLI</div>
+          <span class="pv-badge">CLI Tool</span>
+        </div>
+        <div class="project-body">
+          <div class="project-name">DSA Tracker CLI Tool</div>
+          <p class="project-desc">A command-line tool to track DSA problem-solving progress across topics, difficulty levels, and platforms. Supports notes, filtering, and progress reports.</p>
+          <div class="project-stack">
+            <span class="stack-tag">C++</span>
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">File I/O</span>
+            <span class="stack-tag">CLI</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link primary">Live Demo ↗</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- ML Stock Predictor -->
+      <div class="project-card">
+        <div class="project-visual">
+          <div class="project-visual-bg"><div class="pv-pattern"></div></div>
+          <div class="pv-icon">ML</div>
+          <span class="pv-badge">Machine Learning</span>
+        </div>
+        <div class="project-body">
+          <div class="project-name">ML Stock Predictor</div>
+          <p class="project-desc">A machine learning model that predicts stock price trends using historical data, feature engineering, and regression algorithms built with Scikit-learn and Pandas.</p>
+          <div class="project-stack">
+            <span class="stack-tag">Python</span>
+            <span class="stack-tag">Scikit-learn</span>
+            <span class="stack-tag">Pandas</span>
+            <span class="stack-tag">NumPy</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link primary">Live Demo ↗</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Portfolio Website -->
+      <div class="project-card">
+        <div class="project-visual">
+          <div class="project-visual-bg"><div class="pv-pattern"></div></div>
+          <div class="pv-icon">NKY</div>
+          <span class="pv-badge">This Site</span>
+        </div>
+        <div class="project-body">
+          <div class="project-name">Portfolio Website</div>
+          <p class="project-desc">This portfolio — built from scratch with clean HTML, CSS, and vanilla JS. Designed to present projects and skills to recruiters in a fast, clean interface.</p>
+          <div class="project-stack">
+            <span class="stack-tag">HTML</span>
+            <span class="stack-tag">CSS</span>
+            <span class="stack-tag">JavaScript</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link primary">Live ↗</a>
+            <a href="#" class="proj-link">GitHub</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="building-banner">
+      <div class="building-dot"></div>
+      <div>
+        <div class="building-label">Currently Building</div>
+        <div class="building-text"><span>AIVA</span> — AI Voice Assistant with real-time NLP, voice interface, and full-stack architecture</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="container">
+    <div class="section-label">Experience</div>
+    <h2 class="section-title">Work &amp; Contributions</h2>
+    <div class="divider"></div>
+    <div class="exp-timeline">
+      <div class="exp-item">
+        <div class="exp-date">2024 — Present</div>
+        <div class="exp-content">
+          <div class="exp-role">Freelance Web Developer</div>
+          <div class="exp-org">Independent</div>
+          <p class="exp-desc">Built and delivered full-stack web applications for small businesses and individuals. Handled everything from requirement gathering to deployment, using the MERN stack.</p>
+          <div class="exp-tags"><span class="exp-tag">React</span><span class="exp-tag">Node.js</span><span class="exp-tag">MongoDB</span></div>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-date">2023 — Present</div>
+        <div class="exp-content">
+          <div class="exp-role">Open Source Contributor</div>
+          <div class="exp-org">GitHub</div>
+          <p class="exp-desc">Contributed to open-source projects with bug fixes, documentation improvements, and new features. Actively maintaining personal open-source tools used by the community.</p>
+          <div class="exp-tags"><span class="exp-tag">Git</span><span class="exp-tag">C++</span><span class="exp-tag">Python</span></div>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-date">2023 — Present</div>
+        <div class="exp-content">
+          <div class="exp-role">Technical Club Member</div>
+          <div class="exp-org">NIT Silchar Coding Club</div>
+          <p class="exp-desc">Participating in club activities, organizing coding contests, and mentoring juniors on DSA and competitive programming. Hosting workshops on web development fundamentals.</p>
+          <div class="exp-tags"><span class="exp-tag">DSA</span><span class="exp-tag">Teaching</span><span class="exp-tag">Leadership</span></div>
+        </div>
+      </div>
+      <div class="exp-item">
+        <div class="exp-date">2024</div>
+        <div class="exp-content">
+          <div class="exp-role">Hackathon Participant</div>
+          <div class="exp-org">Multiple National Hackathons</div>
+          <p class="exp-desc">Participated in multiple hackathons, building end-to-end solutions under time constraints. Gained experience with rapid prototyping, team collaboration, and presenting to judges.</p>
+          <div class="exp-tags"><span class="exp-tag">Full-Stack</span><span class="exp-tag">Rapid Prototyping</span><span class="exp-tag">Teamwork</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DSA -->
+<section id="dsa">
+  <div class="container">
+    <div class="section-label">Competitive Programming</div>
+    <h2 class="section-title">DSA &amp; Coding Profiles</h2>
+    <div class="divider"></div>
+    <div class="dsa-grid">
+      <div class="dsa-stat-card">
+        <div class="platform">LeetCode</div>
+        <div class="value">400<span>+</span></div>
+        <div class="label">Problems Solved</div>
+      </div>
+      <div class="dsa-stat-card">
+        <div class="platform">Codeforces</div>
+        <div class="value">1200<span>+</span></div>
+        <div class="label">Rating</div>
+      </div>
+      <div class="dsa-stat-card">
+        <div class="platform">Contests</div>
+        <div class="value">20<span>+</span></div>
+        <div class="label">Participated</div>
+      </div>
+    </div>
+    <div class="dsa-topics">
+      <div class="dsa-topic">Arrays &amp; Strings</div>
+      <div class="dsa-topic">Trees &amp; Graphs</div>
+      <div class="dsa-topic">Dynamic Programming</div>
+      <div class="dsa-topic">Binary Search</div>
+      <div class="dsa-topic">Recursion</div>
+      <div class="dsa-topic">Backtracking</div>
+      <div class="dsa-topic">Greedy</div>
+      <div class="dsa-topic">Hashing</div>
+    </div>
+    <div class="gh-graph">
+      <div class="gh-graph-title">GitHub Contribution Activity</div>
+      <div class="gh-cells" id="gh-cells"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+<section id="achievements">
+  <div class="container">
+    <div class="section-label">Recognition</div>
+    <h2 class="section-title">Achievements</h2>
+    <div class="divider"></div>
+    <div class="ach-grid">
+      <div class="ach-card"><div class="ach-icon">🏆</div><div class="ach-title">Hackathon Finalist</div><div class="ach-detail">Reached finals in multiple national-level hackathons, building impactful solutions under time pressure.</div></div>
+      <div class="ach-card"><div class="ach-icon">💻</div><div class="ach-title">400+ LeetCode Problems</div><div class="ach-detail">Consistently solving medium and hard problems across arrays, DP, graphs, and system design topics.</div></div>
+      <div class="ach-card"><div class="ach-icon">🤖</div><div class="ach-title">Kaggle Participation</div><div class="ach-detail">Participated in Kaggle ML competitions, applying real-world data cleaning, feature engineering, and modelling skills.</div></div>
+      <div class="ach-card"><div class="ach-icon">🎓</div><div class="ach-title">NIT Silchar — JEE Merit</div><div class="ach-detail">Secured admission to NIT Silchar through JEE Mains — one of India's most competitive engineering exams.</div></div>
+      <div class="ach-card"><div class="ach-icon">⭐</div><div class="ach-title">Codeforces Rating 1200+</div><div class="ach-detail">Achieved Specialist-level rating on Codeforces through consistent competitive programming participation.</div></div>
+      <div class="ach-card"><div class="ach-icon">🌐</div><div class="ach-title">Open Source Contributions</div><div class="ach-detail">Contributed to publicly used open-source projects with merged pull requests and active repository maintenance.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog">
+  <div class="container">
+    <div class="section-label">Writing</div>
+    <h2 class="section-title">Blog / Articles</h2>
+    <div class="divider"></div>
+    <div class="blog-grid">
+      <div class="blog-card">
+        <div class="blog-tag">DSA Patterns</div>
+        <div class="blog-title">Sliding Window Pattern: The Complete Guide</div>
+        <div class="blog-snippet">A walkthrough of the sliding window technique with 10 practice problems, time complexity analysis, and common variations.</div>
+        <div class="blog-meta"><span>May 2024</span><span>8 min read →</span></div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-tag">React</div>
+        <div class="blog-title">Understanding useEffect Deeply</div>
+        <div class="blog-snippet">Demystifying React's most misunderstood hook — cleanup functions, dependency arrays, and when not to use it.</div>
+        <div class="blog-meta"><span>Apr 2024</span><span>6 min read →</span></div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-tag">Backend Architecture</div>
+        <div class="blog-title">Designing a Scalable REST API</div>
+        <div class="blog-snippet">How I structured the E-commerce Backend API — auth flows, folder structure, error handling, and rate limiting patterns.</div>
+        <div class="blog-meta"><span>Mar 2024</span><span>10 min read →</span></div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-tag">Machine Learning</div>
+        <div class="blog-title">Building My First ML Project: Stock Predictor</div>
+        <div class="blog-snippet">Lessons from building a stock price predictor — data preprocessing pitfalls, feature selection, and model evaluation.</div>
+        <div class="blog-meta"><span>Feb 2024</span><span>7 min read →</span></div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-tag">DSA Patterns</div>
+        <div class="blog-title">Dynamic Programming Patterns You Must Know</div>
+        <div class="blog-snippet">Breaking down the 7 most common DP patterns seen in coding interviews with annotated code and pattern recognition tips.</div>
+        <div class="blog-meta"><span>Jan 2024</span><span>12 min read →</span></div>
+      </div>
+      <div class="blog-card">
+        <div class="blog-tag">Full-Stack</div>
+        <div class="blog-title">MERN Stack: What I Wish I Knew Earlier</div>
+        <div class="blog-snippet">Hard-earned lessons from building my first full-stack app — environment setup, debugging, and deployment gotchas.</div>
+        <div class="blog-meta"><span>Dec 2023</span><span>9 min read →</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline">
+  <div class="container">
+    <div class="section-label">Journey</div>
+    <h2 class="section-title">My Timeline</h2>
+    <div class="divider"></div>
+    <div class="tl-list">
+      <div class="tl-item">
+        <div class="tl-year">2021 – 2023</div>
+        <div class="tl-event">JEE Preparation</div>
+        <div class="tl-desc">Two years of rigorous preparation for JEE Mains and Advanced, building strong foundations in Mathematics, Physics, and Chemistry.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2023</div>
+        <div class="tl-event">Joined NIT Silchar</div>
+        <div class="tl-desc">Secured a seat in Electrical Engineering at NIT Silchar. Discovered a passion for programming and computer science alongside core EE coursework.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2023</div>
+        <div class="tl-event">First DSA Project — DSA Tracker CLI</div>
+        <div class="tl-desc">Built a CLI tool to track DSA problem-solving progress. First real project that combined C++ and Python for a practical use case.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2024</div>
+        <div class="tl-event">First Full-Stack App — E-commerce Backend</div>
+        <div class="tl-desc">Developed a full-featured REST API with authentication, MongoDB, and Express.js. First time deploying a production-ready backend to the cloud.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-year">2024</div>
+        <div class="tl-event">AIVA Launch</div>
+        <div class="tl-desc">Launched AIVA, an AI Voice Assistant combining full-stack development with NLP. The most ambitious project so far, currently in active development.</div>
+      </div>
+      <div class="tl-item future">
+        <div class="tl-year">2025 →</div>
+        <div class="tl-event">Future Goals</div>
+        <div class="tl-desc">Land a software engineering internship, deepen expertise in systems design and ML, contribute to impactful open-source projects, and build for scale.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="container">
+    <div class="section-label">Get In Touch</div>
+    <h2 class="section-title">Contact</h2>
+    <div class="divider"></div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>I'm actively looking for <strong style="color:var(--text)">software engineering internships</strong> and open to collaborations on interesting projects. Whether you have an opportunity or just want to chat tech — reach out.</p>
+        <div class="contact-links">
+          <a href="mailto:navneet@example.com" class="contact-link">
+            <span class="cl-icon">@</span>
+            <div class="cl-text"><span class="cl-label">Email</span><span class="cl-val">navneet@example.com</span></div>
+          </a>
+          <a href="https://linkedin.com/" target="_blank" class="contact-link">
+            <span class="cl-icon">in</span>
+            <div class="cl-text"><span class="cl-label">LinkedIn</span><span class="cl-val">linkedin.com/in/navneet-yadav</span></div>
+          </a>
+          <a href="https://github.com/" target="_blank" class="contact-link">
+            <span class="cl-icon">⌥</span>
+            <div class="cl-text"><span class="cl-label">GitHub</span><span class="cl-val">github.com/navneet-yadav</span></div>
+          </a>
+          <a href="#" class="contact-link">
+            <span class="cl-icon">↓</span>
+            <div class="cl-text"><span class="cl-label">Resume</span><span class="cl-val">Download PDF</span></div>
+          </a>
+        </div>
+      </div>
+      <div class="contact-form">
+        <div class="form-group">
+          <label>Your Name</label>
+          <input type="text" placeholder="John Doe" />
+        </div>
+        <div class="form-group">
+          <label>Email</label>
+          <input type="email" placeholder="john@company.com" />
+        </div>
+        <div class="form-group">
+          <label>Message</label>
+          <textarea placeholder="Tell me about the opportunity or project..."></textarea>
+        </div>
+        <button class="btn-primary" style="width:100%; justify-content:center; cursor:pointer; border:none; font-family:'DM Sans',sans-serif;">
+          Send Message →
+        </button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-name">Navneet Kumar <span>Yadav</span></div>
+  <div class="footer-links">
+    <a href="https://github.com/" target="_blank">GitHub</a>
+    <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+    <a href="mailto:navneet@example.com">Email</a>
+    <a href="#">Resume</a>
+  </div>
+  <div class="footer-copy">© 2024 Navneet Kumar Yadav</div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
